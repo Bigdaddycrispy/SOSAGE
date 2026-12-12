@@ -2,7 +2,7 @@
 
 **Version 0.1**
 
-The exe is located in build/bin/Release/. If it doesn't work, build it yourself.
+The exe is located in build/bin/Release/ once you build it.
 
 ## Building
 
@@ -123,7 +123,7 @@ Version 1.0, 2026
 
 Copyright (c) 2026 Backdrop Games. All rights reserved.
 Permission is hereby granted, free of charge, to any person obtaining a copy of this game engine software and associated documentation files (the "Software"), to use, study, and modify the Software, subject to the following conditions:
-1. Attribution: Any distribution of the Software, platform port, or project built with the Software must include this copyright notice, this permission notice, and clear, visible credit to Backdrop Games and the original source repository (put the url here once i make the repo).
+1. Attribution: Any distribution of the Software, platform port, or project built with the Software must include this copyright notice, this permission notice, and clear, visible credit to Backdrop Games and the original source repository (https://github.com/Bigdaddycrispy/SOSAGE).
 2. Prohibition on AI-Assisted Modifications: You may not use artificial intelligence, machine learning models, large language models, or automated code-generation tools (including, but not limited to, Copilot, ChatGPT, or Claude) to generate, write, or modify any code, assets, or documentation submitted to or derived from the Software. All modifications must be authored by humans.
 3. Restriction on Standalone Forks and Distribution: You may modify the Software for your own internal or personal use, or to develop and distribute end-user applications (such as video games, including commercial releases) powered by the Software. However, you may not publish, distribute, or host modified versions of the Software as a standalone game engine, editor, tool, or competing distribution.
 4. Platform Port Exception: Notwithstanding Section 3, you are permitted to distribute a modified version of the Software if the modifications are strictly limited to porting the Software to run on a new hardware architecture or operating system platform not officially supported by Backdrop Games (for example, porting the engine to a iOS as that is not a supported platform), provided that all other conditions of this license are met.
