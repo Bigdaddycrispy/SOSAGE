@@ -71,6 +71,17 @@ public:
 SOSAGE_BEHAVIOUR(MyScript)
 ```
 
+## Screenshots!
+
+<img width="1098" height="544" alt="Screenshot (1213)" src="https://github.com/user-attachments/assets/bcf8e7b6-ef16-4bdf-83ef-1c76aa58c5b8" />
+Shadows are indev, so you won't have them when you download. It'll also look far better on v0.2!
+
+<img width="307" height="1008" alt="image" src="https://github.com/user-attachments/assets/c1b32d3c-e7c9-4ffd-a370-e76e5ccfac29" />
+Inspector
+
+<img width="251" height="997" alt="Screenshot (1216)" src="https://github.com/user-attachments/assets/2da8b99a-8da2-493b-ab11-4e10474f41c6" />
+Heirarchy
+
 Scripts are compiled into the editor for now. Eventually I'll have an actual coding language and project browser and stuff. Yknow, like a game engine.
 
 Speaking of eventually:
